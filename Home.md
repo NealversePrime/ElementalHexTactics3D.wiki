@@ -5,12 +5,12 @@ Welcome to the official developer and player wiki for **Elemental Hex Tactics 3D
 This game is a **2.5D HD-2D Tactical Turn-Based Strategy RPG** built from scratch in **Unity 6 (URP)**. It bridges the tactical emergent depth of *Divinity: Original Sin* with the spatial puzzle physics of *Into the Breach*, presented in a modern *Triangle Strategy* / *Octopath Traveler* diorama aesthetic.
 
 ```mermaid
-graph TD
-    A["⚔️ Elemental Hex Tactics 3D"] --> B["🌋 Reactive Elemental Terrain\n(Fire, Water, Earth)"]
-    A --> C["💨 Kinetic Physics & Shoves\n(Wall-Slams, Collisions, Cliffs)"]
-    A --> D["⛓️ Status Denial Mobility Traps\n(Deep Water & Mud: Immobilize/Cripple)"]
-    A --> E["🧙 FFT Attunement System\n(Terrain buffs & Core Harvesting)"]
-    A --> F["🎨 HD-2D Diorama Engine\n(Tilt-Shift DoF, Procedural Particle VFX)"]
+flowchart TD
+    A["Elemental Hex Tactics 3D"] --> B["Reactive Elemental Terrain<br/>Fire, Water, Earth"]
+    A --> C["Kinetic Physics and Shoves<br/>Wall-Slams and Collisions"]
+    A --> D["Status Denial Mobility Traps<br/>Deep Water and Mud"]
+    A --> E["FFT Attunement System<br/>Terrain buffs and Core Harvesting"]
+    A --> F["HD-2D Diorama Engine<br/>Tilt-Shift DoF and Particle VFX"]
 ```
 
 ---
